@@ -3,11 +3,11 @@
 # ── Films ──
 # credits: list of (person, role). kiang: Kiang Collective's role on the project, if any.
 UPCOMING = [
-    {"title": "Wild India", "by": "Terra Mater", "year": "2026", "status": "Completed · release to be announced",
+    {"title": "India: Monsoon Kingdom", "by": "Terra Mater", "year": "2026", "status": "Completed · release to be announced",
      "credits": [], "kiang": "Line production and camera"},
     {"title": "Wild Day in Singapore", "by": "Terra Mater", "year": "2026", "status": "In post-production",
      "credits": [], "kiang": "Camera"},
-    {"title": "Natural history film for NHK", "by": "NHK", "year": "", "status": "In post-production · title to be announced",
+    {"title": "India's Desert", "by": "NHK", "year": "", "status": "In post-production",
      "credits": [], "kiang": "Line production and camera"},
 ]
 
