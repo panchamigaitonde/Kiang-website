@@ -67,6 +67,8 @@ def home():
     body = f"""
 <header class="hero">
   <video class="hero-media" autoplay muted loop playsinline preload="auto" poster="images/landing-hero-poster.jpg" aria-label="Scenes from the field: waterfalls, a leopard, misty forests and Himalayan mountains">
+    <source src="images/m/landing-hero.webm" type="video/webm" media="(max-width: 700px) and (orientation: portrait)">
+    <source src="images/m/landing-hero.mp4" type="video/mp4" media="(max-width: 700px) and (orientation: portrait)">
     <source src="images/landing-hero.webm" type="video/webm">
     <source src="images/landing-hero.mp4" type="video/mp4">
   </video>

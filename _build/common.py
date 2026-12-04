@@ -1,5 +1,6 @@
 """Shared pieces for every Kiang page: head, navigation, footer, helpers."""
-import html, json
+import html, json, os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 SITE = "https://kiang.in"
 FORMSPREE = "https://formspree.io/f/xykvqnge"
@@ -25,7 +26,9 @@ def pic(name, alt, cls="", lazy=True, style=""):
     load = ' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"'
     c = f' class="{cls}"' if cls else ""
     s = f' style="{style}"' if style else ""
-    return (f'<picture><source srcset="images/{name}.webp" type="image/webp">'
+    mob = (f'<source media="(max-width: 700px)" srcset="images/m/{name}.webp" type="image/webp">'
+           if os.path.exists(os.path.join(ROOT, "images", "m", name + ".webp")) else "")
+    return (f'<picture>{mob}<source srcset="images/{name}.webp" type="image/webp">'
             f'<img src="images/{name}.jpg" alt="{e(alt)}"{c}{s}{load}></picture>')
 
 
@@ -89,7 +92,7 @@ def head(title, description, path, image="images/landing-hero-poster.jpg", image
 <link rel="apple-touch-icon" href="images/favicon-512.png">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=10">
+<link rel="stylesheet" href="assets/site.css?v=12">
 {ld}
 </head>
 <body>
@@ -151,7 +154,7 @@ def footer(cta=True):
     </div>
   </div>
 </div>
-<script src="assets/site.js?v=1"></script>
+<script src="assets/site.js?v=2"></script>
 </body>
 </html>
 """

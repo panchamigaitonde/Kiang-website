@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="images/favicon-512.png">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=10">
+<link rel="stylesheet" href="assets/site.css?v=12">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Kiang Collective", "legalName": "Kiang Collective LLP", "url": "https://kiang.in", "logo": "https://kiang.in/images/kiang-logo.png", "description": "Kiang Collective works on wildlife films with broadcasters and production houses, and leads small wildlife expeditions.", "foundingDate": "2024", "founder": [{"@type": "Person", "name": "Panchami Gaitonde"}, {"@type": "Person", "name": "Pradeep Hegde"}], "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"}, "email": "panchami@kiang.in", "telephone": "+919480056287", "sameAs": ["https://www.instagram.com/kiangcollective/"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TouristTrip", "name": "Ghost of the Himalayas", "description": "Ten days in winter Spiti looking for the snow leopard, 22–31 January 2027. Six guests, led by Kiang Collective from Chicham at 4,150 m.", "url": "https://kiang.in/expedition-spiti-2027.html", "image": "https://kiang.in/images/hero-pugmark.jpg", "provider": {"@type": "Organization", "name": "Kiang Collective", "url": "https://kiang.in"}}</script>
 </head>
@@ -48,7 +48,7 @@
 <main id="main">
 
 <section class="hero short">
-  <picture><source srcset="images/hero-pugmark.webp" type="image/webp"><img src="images/hero-pugmark.jpg" alt="Snow leopard pugmarks in fresh snow" class="hero-media" fetchpriority="high"></picture>
+  <picture><source media="(max-width: 700px)" srcset="images/m/hero-pugmark.webp" type="image/webp"><source srcset="images/hero-pugmark.webp" type="image/webp"><img src="images/hero-pugmark.jpg" alt="Snow leopard pugmarks in fresh snow" class="hero-media" fetchpriority="high"></picture>
   <div class="hero-shade"></div>
   <div class="hero-content"><div class="eyebrow">Kiang Expedition · 22–31 January 2027</div><h1>Ghost of the Himalayas</h1><p class="hero-sub">In search of the snow leopard, in winter Spiti</p></div>
 </section>
@@ -59,7 +59,7 @@
 
   <section class="section reveal">
     <div class="feature"><div class="feature-media tall"><video autoplay muted loop playsinline preload="metadata" poster="images/spiti-leopard-poster.jpg" aria-label="A snow leopard filmed in Spiti">
-          <source src="images/spiti-leopard.webm" type="video/webm"><source src="images/spiti-leopard.mp4" type="video/mp4"></video></div>
+          <source src="images/m/spiti-leopard.webm" type="video/webm" media="(max-width: 700px)"><source src="images/m/spiti-leopard.mp4" type="video/mp4" media="(max-width: 700px)"><source src="images/spiti-leopard.webm" type="video/webm"><source src="images/spiti-leopard.mp4" type="video/mp4"></video></div>
       <div><span class="eyebrow">From the field</span><h2 style="margin:14px 0 24px">The ghost, seen</h2>
         <div class="prose"><p>Some winters, the mountains keep their secret. Other times, a snow leopard settles on a far ridge and watches you back.</p><p>There is no guarantee of a sighting. What we offer is time in the right place, in the cold and the quiet of Spiti, with people who know it well.</p></div><p class="caption">Filmed on a Kiang expedition in Spiti, 2025.</p></div>
     </div>
@@ -115,6 +115,7 @@
     <a class="btn" href="spiti-snow-leopard-2027.pdf" download>Download the brochure (PDF)</a>
   </div>
 </section>
+<div class="trip-bar"><div><span>US$ 1,620 pp</span><small>22–31 Jan 2027 · 6 guests</small></div><a class="btn solid" href="contact.html#expeditions">Enquire</a></div>
 </main>
 <footer class="site-footer">
   <div class="footer-cta">
@@ -148,6 +149,6 @@
     </div>
   </div>
 </div>
-<script src="assets/site.js?v=1"></script>
+<script src="assets/site.js?v=2"></script>
 </body>
 </html>

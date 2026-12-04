@@ -106,3 +106,18 @@
     });
   });
 })();
+
+// Sticky enquire bar on trip pages (phones): show after the hero, hide at the contact block
+(function () {
+  var bar = document.querySelector('.trip-bar');
+  if (!bar) return;
+  var hero = document.querySelector('.hero');
+  var end = document.querySelector('.trip-contact');
+  function update() {
+    var past = hero ? hero.getBoundingClientRect().bottom < 0 : window.scrollY > 400;
+    var atEnd = end ? end.getBoundingClientRect().top < window.innerHeight : false;
+    bar.classList.toggle('show', past && !atEnd);
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();

@@ -6,6 +6,7 @@ SPITI = {
     "title": "Ghost of the Himalayas", "sub": "In search of the snow leopard, in winter Spiti",
     "hero": "hero-pugmark", "hero_alt": "Snow leopard pugmarks in fresh snow",
     "eyebrow": "Kiang Expedition · 22–31 January 2027",
+    "dates_short": "22–31 Jan 2027 · 6 guests",
     "facts": [("Location", "Spiti Valley, Himachal Pradesh"), ("Altitude", "4,150 m"), ("Duration", "10 days · 9 nights"),
               ("Dates", "22–31 Jan 2027"), ("Group", "6 guests")],
     "feature": {"video": "spiti-leopard", "poster": "spiti-leopard-poster", "kicker": "From the field", "h": "The ghost, seen",
@@ -114,7 +115,7 @@ def page(t, price):
     f = t["feature"]
     if "video" in f:
         media = f"""<div class="feature-media tall"><video autoplay muted loop playsinline preload="metadata" poster="images/{f['poster']}.jpg" aria-label="A snow leopard filmed in Spiti">
-          <source src="images/{f['video']}.webm" type="video/webm"><source src="images/{f['video']}.mp4" type="video/mp4"></video></div>"""
+          <source src="images/m/{f['video']}.webm" type="video/webm" media="(max-width: 700px)"><source src="images/m/{f['video']}.mp4" type="video/mp4" media="(max-width: 700px)"><source src="images/{f['video']}.webm" type="video/webm"><source src="images/{f['video']}.mp4" type="video/mp4"></video></div>"""
     else:
         media = f'<div class="feature-media wide">{pic(f["image"], "A Great Indian Bustard in Desert National Park")}</div>'
     days = "".join(f'<div class="day"><div class="meta">{d}<span>{dt}</span></div><div><h3>{h}</h3><p>{p}</p></div></div>' for d, dt, h, p in t["days"])
@@ -201,6 +202,7 @@ def page(t, price):
     <a class="btn" href="{t['pdf']}" download>Download the brochure (PDF)</a>
   </div>
 </section>
+{"" if t.get("closed") else f'<div class="trip-bar"><div><span>{price}</span><small>{t["dates_short"] if "dates_short" in t else ""}</small></div><a class="btn solid" href="contact.html#expeditions">Enquire</a></div>'}
 """
 
 
