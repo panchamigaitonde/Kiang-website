@@ -305,6 +305,7 @@ a:hover .play { opacity: 1; }
 }
 
 .trip-bar { display: none; }
+.price-inr { display: block; margin-top: 6px; font-family: var(--mono); font-size: 13px; letter-spacing: .06em; color: var(--muted); text-transform: none; }
 /* ── Responsive ── */
 @media (max-width: 1100px) {
   .card-grid, .short-grid, .journal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -356,6 +357,7 @@ a:hover .play { opacity: 1; }
   .trip-bar span { display: block; font-family: var(--display); font-weight: 600; font-size: 20px; letter-spacing: .04em; }
   .trip-bar small { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
   .trip-bar .btn { padding: 12px 22px; }
+  .trip-bar span .price-inr { display: inline; margin: 0 0 0 8px; font-size: 12px; letter-spacing: .04em; }
   /* bigger tap targets on phones */
   .footer-info { gap: 0; }
   .footer-info a { display: block; padding: 9px 0; }

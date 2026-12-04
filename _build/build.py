@@ -36,6 +36,16 @@ def credits_html(credits, kiang=""):
     return "<br>".join(parts)
 
 
+def inr(n):
+    """Indian digit grouping: 150150 -> ₹1,50,150"""
+    s = str(n)
+    if len(s) > 3:
+        head, tail = s[:-3], s[-3:]
+        head = ",".join([head[max(0, i - 2):i] for i in range(len(head), 0, -2)][::-1])
+        s = head + "," + tail
+    return "₹" + s
+
+
 def spiti_price():
     return f"US$ {SPITI_USD:,}" if SPITI_USD else "Price on request"
 
@@ -128,7 +138,7 @@ def home():
     </div>
     {trip_row("expedition-spiti-2027.html", "landscape-snow-leopard", "Snow leopard in Spiti",
               "Spiti Valley · 4,150 m · 22–31 Jan 2027", "Ghost of the Himalayas",
-              "In search of the snow leopard · 10 days · 6 guests", spiti_price(), "per person", None)}
+              "In search of the snow leopard · 10 days · 6 guests", spiti_price(), (inr(SPITI_INR) + " · per person") if SPITI_INR else "per person", None)}
   </div>
 </section>
 
@@ -282,7 +292,7 @@ def expeditions():
     <div>
       {trip_row("expedition-spiti-2027.html", "landscape-snow-leopard", "Snow leopard in Spiti",
                 "Spiti Valley · 4,150 m · 22–31 Jan 2027", "Ghost of the Himalayas",
-                "In search of the snow leopard · 10 days, 9 nights · 6 guests", spiti_price(), "per person", None)}
+                "In search of the snow leopard · 10 days, 9 nights · 6 guests", spiti_price(), (inr(SPITI_INR) + " · per person") if SPITI_INR else "per person", None)}
       {trip_row("expedition-rajasthan-2026.html", "rajasthan-bustard", "Great Indian Bustard in Rajasthan",
                 "Rajasthan · Wetland, grassland, desert · 8–16 Dec 2026", "The Land of Bustards",
                 "A winter birding tour across three habitats · 9 days, 8 nights", f"US$ {RAJASTHAN_USD:,}", "per person", "Closed")}
@@ -516,6 +526,6 @@ def seo_files():
 
 if __name__ == "__main__":
     home(); films(); expeditions(); about(); contact(); journal()
-    trips.build(write, spiti_price)
+    trips.build(write, spiti_price, inr(SPITI_INR) if SPITI_INR else "")
     seo_files()
     print("built")

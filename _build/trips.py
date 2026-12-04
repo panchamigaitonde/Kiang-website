@@ -206,9 +206,9 @@ def page(t, price):
 """
 
 
-def build(write, spiti_price):
+def build(write, spiti_price, spiti_inr=""):
     sp = spiti_price()
-    sp_val = sp + (" pp" if SPITI_USD else "")
+    sp_val = sp + (" pp" if SPITI_USD else "") + (f'<small class="price-inr">{spiti_inr} pp</small>' if spiti_inr else "")
     for t, price, desc in [
         (SPITI, sp_val, "Ten days in winter Spiti looking for the snow leopard, 22–31 January 2027. Six guests, led by Kiang Collective from Chicham at 4,150 m."),
         (RAJ, f"US$ {RAJASTHAN_USD:,} pp", "A nine-day winter birding tour across Rajasthan's wetlands, grasslands and desert, in search of the Great Indian Bustard. This departure is closed."),

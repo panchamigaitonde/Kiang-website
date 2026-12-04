@@ -12,7 +12,8 @@ INSTAGRAM = "https://www.instagram.com/kiangcollective/"
 GOOGLE_REVIEWS = "https://share.google/rk4XKNHByz2eApeV1"
 
 # Spiti price in US dollars. Set to a number (e.g. 1750) to show it on the site.
-SPITI_USD = 1620
+SPITI_USD = 1600
+SPITI_INR = 150150
 RAJASTHAN_USD = 6029
 
 NAV = [("films.html", "Films"), ("expeditions.html", "Expeditions"),
@@ -92,7 +93,7 @@ def head(title, description, path, image="images/landing-hero-poster.jpg", image
 <link rel="apple-touch-icon" href="images/favicon-512.png">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=12">
+<link rel="stylesheet" href="assets/site.css?v=13">
 {ld}
 </head>
 <body>
