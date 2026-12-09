@@ -4,11 +4,14 @@
 # credits: list of (person, role). kiang: Kiang Collective's role on the project, if any.
 UPCOMING = [
     {"title": "India: Monsoon Kingdom", "by": "Terra Mater", "year": "2026", "status": "Completed · release to be announced",
-     "credits": [], "kiang": "Line production and camera"},
+     "credits": [], "kiang": "Line production and camera",
+     "img": "film-monsoon-kingdom", "img_alt": "Title card of India: Monsoon Kingdom, an elephant walking across a grassy ridge below misty hills"},
     {"title": "Wild Day in Singapore", "by": "Terra Mater", "year": "2026", "status": "In post-production",
-     "credits": [], "kiang": "Camera"},
+     "credits": [], "kiang": "Camera",
+     "img": "film-singapore-wild-day-out", "img_alt": "Title card of the Singapore film over the Marina Bay skyline at dawn"},
     {"title": "India's Desert", "by": "NHK", "year": "", "status": "In post-production",
-     "credits": [], "kiang": "Line production and camera"},
+     "credits": [], "kiang": "Line production and camera",
+     "img": "film-indias-desert", "img_alt": "Two desert fox cubs at the mouth of their den"},
 ]
 
 FEATURES = [

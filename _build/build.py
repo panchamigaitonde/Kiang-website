@@ -50,6 +50,12 @@ def spiti_price():
     return f"US$ {SPITI_USD:,}" if SPITI_USD else "Price on request"
 
 
+def upcoming_thumb(f):
+    if f.get("img"):
+        return f'<div class="thumb">{pic(f["img"], f["img_alt"])}</div>'
+    return f'<div class="thumb text-only"><span>{e(f["by"])}<br>{f["year"] or "&nbsp;"}</span></div>'
+
+
 # ───────────────────────── HOME ─────────────────────────
 def home():
     raptors, tamil = FEATURES[0], FEATURES[1]
@@ -62,7 +68,7 @@ def home():
         <div class="credit">{credits_html(raptors['credits'])}</div>
       </a>
       <a class="film-card" href="films.html">
-        <div class="thumb text-only"><span>Terra Mater<br>2026</span></div>
+        {upcoming_thumb(wild_india)}
         <span class="meta">{wild_india['by']} · {wild_india['year']} · Upcoming</span>
         <h3>{wild_india['title']}</h3>
         <div class="credit">{credits_html(wild_india['credits'], wild_india['kiang'])}</div>
@@ -191,7 +197,7 @@ def trip_row(href, img, alt, meta, title, sub, price, price_note, badge):
 def films():
     up = "".join(f"""
       <div class="film-row">
-        <div class="thumb text-only"><span>{e(f['by'])}<br>{f['year'] or '&nbsp;'}</span></div>
+        {upcoming_thumb(f)}
         <div>
           <span class="meta">{e(f['by'])}{' · ' + f['year'] if f['year'] else ''} · {e(f['status'])}</span>
           <h3>{e(f['title'])}</h3>
