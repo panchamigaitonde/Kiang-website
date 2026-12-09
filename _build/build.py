@@ -326,8 +326,9 @@ def expeditions():
 
 # ───────────────────────── ABOUT ─────────────────────────
 def about():
-    body = page_hero("About Kiang", "", "landscape-enquire-banner",
-                     "A snow-dusted high-altitude valley under a clear winter sky", "Kiang Collective LLP · Bengaluru") + f"""
+    body = page_hero("About Kiang", "", "landscape-olive-ridley",
+                     "An olive ridley sea turtle hauling itself up a sandy beach, waves breaking behind it", "Kiang Collective LLP · Bengaluru",
+                     style="object-position:66% 80%") + f"""
 <div class="wrap">
   <section class="section reveal">
     <div class="split">
@@ -386,7 +387,7 @@ def about():
 """
     write("about.html", head("About — Panchami Gaitonde and Pradeep Hegde | Kiang Collective",
                              "Kiang Collective is Panchami Gaitonde and Pradeep Hegde, wildlife filmmakers and expedition leaders based in Bengaluru.",
-                             "about.html", "images/landscape-enquire-banner.jpg", "A snow-dusted Himalayan valley")
+                             "about.html", "images/landscape-olive-ridley.jpg", "An olive ridley sea turtle on a sandy beach")
           + nav("about.html") + body + footer())
 
 

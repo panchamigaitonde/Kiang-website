@@ -161,10 +161,10 @@ def footer(cta=True):
 """
 
 
-def page_hero(title, sub, image, alt, eyebrow=""):
+def page_hero(title, sub, image, alt, eyebrow="", style=""):
     eb = f'<div class="eyebrow">{eyebrow}</div>' if eyebrow else ""
     return f"""<section class="hero short">
-  {pic(image, alt, "hero-media", lazy=False)}
+  {pic(image, alt, "hero-media", lazy=False, style=style)}
   <div class="hero-shade"></div>
   <div class="hero-content">{eb}<h1>{title}</h1>{f'<p class="hero-sub">{sub}</p>' if sub else ''}</div>
 </section>
