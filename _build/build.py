@@ -287,7 +287,8 @@ def films():
 # ───────────────────────── EXPEDITIONS ─────────────────────────
 def expeditions():
     body = page_hero("Expeditions", "Six guests per trip, led by Panchami and Pradeep",
-                     "landscape-snow-leopard", "A snow leopard in winter Spiti", "Kiang Expeditions") + f"""
+                     "landscape-snow-leopard", "A snow leopard in winter Spiti", "Kiang Expeditions",
+                     style="object-position:72% 0%") + f"""
 <div class="wrap">
   <section class="section reveal">
     <p class="lead">Six guests per trip, led by Panchami and Pradeep, with local naturalists who know these valleys.</p>
